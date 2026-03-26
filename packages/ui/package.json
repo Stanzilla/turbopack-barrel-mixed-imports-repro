@@ -1,0 +1,10 @@
+{
+  "name": "@my-org/ui",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    "./typography": "./typography/index.tsx",
+    "./typography/Overline": "./typography/Overline.tsx",
+    "./typography/Text": "./typography/Text.tsx"
+  }
+}
